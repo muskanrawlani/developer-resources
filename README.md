@@ -24,3 +24,41 @@ A curated collection of useful resources, documentation, tools, and cheat sheets
 ---
 
 *Useful links, better learning, one bookmark at a time.*
+
+## 🔀 Git & GitHub
+
+Useful resources to understand version control, manage repositories, and collaborate on projects.
+
+| Resource | Description |
+|---|---|
+| [Git Handbook](https://guides.github.com/introduction/git-handbook/) | Learn Git fundamentals |
+| [GitHub Skills](https://skills.github.com/) | Interactive GitHub tutorials |
+| [Oh My Git!](https://ohmygit.org/) | Learn Git through a visual game |
+| [Git Cheat Sheet](https://education.github.com/git-cheat-sheet-education.pdf) | Quick reference for Git commands |
+| [Pro Git Book](https://git-scm.com/book/en/v2) | Comprehensive Git documentation |
+| [GitHub Docs](https://docs.github.com/) | Official GitHub guides |
+
+### Essential Git Commands
+
+```bash
+git init
+git clone <repository-url>
+git status
+git add .
+git commit -m "your commit message"
+git push
+git pull
+git log
+```
+
+### Useful GitHub Concepts
+- Repositories
+- Commits and branches
+- Pull Requests
+- Issues
+- Forking and cloning
+- Merge conflicts
+
+---
+
+*Learning version control, one commit at a time.*

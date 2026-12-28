@@ -62,3 +62,29 @@ git log
 ---
 
 *Learning version control, one commit at a time.*
+
+ ## 🎨 HTML & CSS Resources
+
+Useful websites to learn frontend development, understand layouts, and improve styling skills.
+
+| Resource | Description |
+|---|---|
+| [MDN HTML](https://developer.mozilla.org/en-US/docs/Web/HTML) | HTML documentation |
+| [MDN CSS](https://developer.mozilla.org/en-US/docs/Web/CSS) | CSS documentation |
+| [Flexbox Froggy](https://flexboxfroggy.com/) | Learn CSS Flexbox through a game |
+| [Grid Garden](https://cssgridgarden.com/) | Practice CSS Grid |
+| [CSS-Tricks](https://css-tricks.com/) | CSS guides and techniques |
+| [Can I Use](https://caniuse.com/) | Check browser support for CSS features |
+| [Frontend Mentor](https://www.frontendmentor.io/) | Practice frontend projects |
+
+### Topics to Explore
+- HTML structure and semantic elements
+- CSS selectors and properties
+- Flexbox and Grid
+- Responsive web design
+- Media queries
+- CSS animations and transitions
+
+---
+
+*Design, experiment, build, repeat.*

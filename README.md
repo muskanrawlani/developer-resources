@@ -88,3 +88,30 @@ Useful websites to learn frontend development, understand layouts, and improve s
 ---
 
 *Design, experiment, build, repeat.*
+
+## 🐍 Python Resources
+
+Useful resources to learn Python, understand programming concepts, and practice coding.
+
+| Resource | Description |
+|---|---|
+| [Python Official Docs](https://docs.python.org/3/) | Official Python documentation |
+| [Programiz Python](https://www.programiz.com/python-programming) | Beginner-friendly Python tutorials |
+| [W3Schools Python](https://www.w3schools.com/python/) | Python basics and examples |
+| [Real Python](https://realpython.com/) | Python tutorials and guides |
+| [Exercism Python](https://exercism.org/tracks/python) | Python coding exercises |
+| [HackerRank Python](https://www.hackerrank.com/domains/python) | Python practice challenges |
+
+### Topics to Explore
+- Variables and Data Types
+- Conditional Statements
+- Loops
+- Functions
+- Lists, Tuples and Dictionaries
+- Strings
+- File Handling
+- Object-Oriented Programming
+
+---
+
+*One concept at a time. One program at a time.*

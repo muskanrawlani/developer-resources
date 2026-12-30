@@ -115,3 +115,30 @@ Useful resources to learn Python, understand programming concepts, and practice 
 ---
 
 *One concept at a time. One program at a time.*
+
+## 💻 C++ Resources
+
+Useful resources to learn C++, understand programming concepts, and strengthen problem-solving skills.
+
+| Resource | Description |
+|---|---|
+| [LearnCpp](https://www.learncpp.com/) | Detailed C++ tutorials |
+| [cppreference](https://en.cppreference.com/w/) | C++ language reference |
+| [W3Schools C++](https://www.w3schools.com/cpp/) | Beginner-friendly C++ tutorials |
+| [Programiz C++](https://www.programiz.com/cpp-programming) | C++ concepts and examples |
+| [GeeksforGeeks C++](https://www.geeksforgeeks.org/cpp/) | C++ tutorials and practice |
+| [CSES Problem Set](https://cses.fi/problemset/) | Algorithmic problem-solving practice |
+
+### Topics to Explore
+- Variables and Data Types
+- Conditional Statements and Loops
+- Functions
+- Arrays and Strings
+- Pointers and References
+- Object-Oriented Programming
+- STL (Standard Template Library)
+- Data Structures and Algorithms
+
+---
+
+*Keep learning. Keep compiling. Keep improving.*

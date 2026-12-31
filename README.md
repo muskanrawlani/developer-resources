@@ -162,3 +162,20 @@ A collection of useful tools for coding, designing, debugging, and productivity.
 ---
 
 *Good tools make building a little easier.*
+
+## 🌍 Useful Websites for Developers
+
+| Website | Purpose |
+|---|---|
+| [roadmap.sh](https://roadmap.sh/) | Developer learning roadmaps |
+| [Dev.to](https://dev.to/) | Developer articles and community |
+| [Hashnode](https://hashnode.com/) | Technical blogs |
+| [Stack Overflow](https://stackoverflow.com/) | Programming questions and answers |
+| [GitHub Explore](https://github.com/explore) | Discover open-source projects |
+| [Product Hunt](https://www.producthunt.com/) | Discover new tech products |
+| [Awwwards](https://www.awwwards.com/) | Website design inspiration |
+| [Dribbble](https://dribbble.com/) | Creative and UI inspiration |
+
+---
+
+*Explore ideas. Find inspiration. Build something of your own.*

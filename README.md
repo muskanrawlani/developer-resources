@@ -142,3 +142,23 @@ Useful resources to learn C++, understand programming concepts, and strengthen p
 ---
 
 *Keep learning. Keep compiling. Keep improving.*
+
+## 🧰 Free Developer Tools
+
+A collection of useful tools for coding, designing, debugging, and productivity.
+
+| Tool | Use |
+|---|---|
+| [VS Code](https://code.visualstudio.com/) | Code editor |
+| [CodePen](https://codepen.io/) | Experiment with frontend code |
+| [Replit](https://replit.com/) | Online coding environment |
+| [Excalidraw](https://excalidraw.com/) | Create diagrams and sketches |
+| [Figma](https://www.figma.com/) | UI/UX design |
+| [Coolors](https://coolors.co/) | Generate colour palettes |
+| [Google Fonts](https://fonts.google.com/) | Explore fonts |
+| [TinyPNG](https://tinypng.com/) | Compress images |
+| [Canva](https://www.canva.com/) | Create graphics and presentations |
+
+---
+
+*Good tools make building a little easier.*

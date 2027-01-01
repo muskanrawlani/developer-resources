@@ -2,6 +2,17 @@
 
 A curated collection of useful resources, documentation, tools, and cheat sheets for developers.
 
+## 📌 Contents
+
+- [Web Development](#-web-development)
+- [Programming](#-programming)
+- [Developer Tools](#-developer-tools)
+- [Git & GitHub](#-git--github)
+- [HTML & CSS](#-html--css-resources)
+- [Python](#-python-resources)
+- [C++](#-c-resources)
+- [Useful Websites](#-useful-websites-for-developers)
+
 ## 🌐 Web Development
 - [MDN Web Docs](https://developer.mozilla.org/) — HTML, CSS and JavaScript documentation.
 - [CSS-Tricks](https://css-tricks.com/) — CSS guides and techniques.
